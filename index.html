@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cauani Cordeiro — Desenvolvedora Full Stack</title>
+<meta name="description" content="Portfólio de Cauani Cordeiro: sistemas em tempo real, APIs, mensageria e produtos no ar." />
+<style>
+  :root {
+    --fundo: #faf7f0; --painel: #ffffff; --borda: #e4ddcd;
+    --texto: #2a2823; --suave: #6f6a5e; --acento: #b8860b; --acento-claro: #f2c14e;
+  }
+  [data-tema="escuro"] {
+    --fundo: #1a1a1c; --painel: #262628; --borda: #38383b;
+    --texto: #f2efe9; --suave: #a8a29a; --acento: #f2c14e; --acento-claro: #f2c14e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, system-ui, -apple-system, sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.6; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
+  header { position: sticky; top: 0; background: var(--fundo); border-bottom: 1px solid var(--borda); z-index: 10; }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 0.9rem 0; }
+  .logo { font-weight: 800; font-size: 1.15rem; }
+  .logo span { color: var(--acento); }
+  .nav nav { display: flex; gap: 1.25rem; align-items: center; }
+  .nav a { color: var(--texto); text-decoration: none; font-size: 0.95rem; }
+  .nav a:hover { color: var(--acento); }
+  #tema { border: 1px solid var(--borda); background: var(--painel); color: var(--texto); border-radius: 999px; padding: 0.35rem 0.8rem; cursor: pointer; }
+  .hero { padding: 4.5rem 0 3rem; text-align: left; }
+  .hero .ola { color: var(--acento); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.85rem; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin: 0.5rem 0; }
+  .hero p { max-width: 640px; color: var(--suave); font-size: 1.1rem; }
+  .acoes { display: flex; gap: 0.75rem; margin-top: 1.75rem; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 0.7rem 1.4rem; border-radius: 999px; text-decoration: none; font-weight: 600; }
+  .btn-primario { background: var(--acento-claro); color: #1a1a1c; }
+  .btn-secundario { border: 1px solid var(--borda); color: var(--texto); background: var(--painel); }
+  .numeros { display: flex; gap: 2.5rem; flex-wrap: wrap; margin-top: 2.5rem; }
+  .numero b { font-size: 1.6rem; display: block; }
+  .numero span { color: var(--suave); font-size: 0.9rem; }
+  section { padding: 3rem 0; }
+  h2 { font-size: 1.7rem; margin-bottom: 0.5rem; }
+  .sub { color: var(--suave); margin-bottom: 2rem; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.25rem; }
+  .card { background: var(--painel); border: 1px solid var(--borda); border-radius: 16px; padding: 1.5rem; display: flex; flex-direction: column; gap: 0.6rem; }
+  .card h3 { font-size: 1.15rem; }
+  .card p { color: var(--suave); font-size: 0.95rem; flex: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .tag { font-size: 0.75rem; border: 1px solid var(--borda); border-radius: 999px; padding: 0.15rem 0.6rem; color: var(--suave); }
+  .links { display: flex; gap: 1rem; }
+  .links a { color: var(--acento); font-weight: 600; text-decoration: none; font-size: 0.92rem; }
+  .sobre { max-width: 720px; }
+  .sobre p { margin-bottom: 1rem; color: var(--suave); }
+  .stack { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .stack .tag { font-size: 0.85rem; padding: 0.35rem 0.8rem; }
+  footer { border-top: 1px solid var(--borda); padding: 2rem 0 3rem; color: var(--suave); font-size: 0.92rem; }
+  footer a { color: var(--acento); text-decoration: none; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="logo">caucode<span>_</span></div>
+    <nav>
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <button id="tema" type="button">Tema</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="hero">
+    <div class="ola">Olá, eu sou a Cauani</div>
+    <h1>Desenvolvedora Full Stack que constrói sistemas em tempo real.</h1>
+    <p>React, TypeScript, Node.js e PostgreSQL — APIs REST, mensageria e tempo real em produção para mais de 1.500 usuários. Também ensino programação para 57 mil+ pessoas.</p>
+    <div class="acoes">
+      <a class="btn btn-primario" href="#projetos">Ver projetos no ar</a>
+      <a class="btn btn-secundario" href="https://www.linkedin.com/in/cauanicordeiro/" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a class="btn btn-secundario" href="https://github.com/cauanicordeiro" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+    <div class="numeros">
+      <div class="numero"><b>170</b><span>PRs de autoria</span></div>
+      <div class="numero"><b>549</b><span>tarefas entregues</span></div>
+      <div class="numero"><b>10M</b><span>mensagens/mês no produto</span></div>
+      <div class="numero"><b>57 mil+</b><span>pessoas aprendendo comigo</span></div>
+    </div>
+  </div>
+
+  <section id="projetos">
+    <h2>Projetos no ar</h2>
+    <p class="sub">Tudo abaixo está publicado e funcionando — clica e testa.</p>
+    <div class="grade">
+      <article class="card">
+        <h3>DevChat_</h3>
+        <p>Chat em tempo real open source: salas da comunidade, presença, "digitando...", blindagem anti-flood e rate limit por cliente. Construído e endurecido ao vivo com a comunidade testando.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">Socket.io</span><span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">JWT</span></div>
+        <div class="links"><a href="https://devchat-eight.vercel.app" target="_blank" rel="noreferrer">Abrir app</a><a href="https://github.com/cauanicordeiro/devchat" target="_blank" rel="noreferrer">Código</a></div>
+      </article>
+      <article class="card">
+        <h3>MiniBank API</h3>
+        <p>API bancária em Java e Spring Boot: transferências atômicas com lock pessimista ordenado (sem deadlock), rollback comprovado em teste de concorrência e telinha web para testar.</p>
+        <div class="tags"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">JPA</span><span class="tag">JUnit</span></div>
+        <div class="links"><a href="https://devchat.alwaysdata.net/minibank/" target="_blank" rel="noreferrer">Testar</a><a href="https://github.com/cauanicordeiro/minibank-api" target="_blank" rel="noreferrer">Código</a></div>
+      </article>
+      <article class="card">
+        <h3>HelpDesk</h3>
+        <p>Sistema de chamados com 3 perfis (admin, técnico, cliente), permissões por papel e propriedade, máquina de estados do ticket e totais recalculados no servidor. 36 testes no backend.</p>
+        <div class="tags"><span class="tag">TypeScript</span><span class="tag">Express</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">React</span></div>
+        <div class="links"><a href="https://helpdesk-red-rho.vercel.app" target="_blank" rel="noreferrer">Abrir app</a><a href="https://github.com/cauanicordeiro/helpdesk" target="_blank" rel="noreferrer">Código</a></div>
+      </article>
+      <article class="card">
+        <h3>Gerenciador de Tarefas</h3>
+        <p>Gestão de equipes e tarefas com papéis admin/membro, filtros, histórico transacional de alterações e autenticação JWT. 22 testes passando.</p>
+        <div class="tags"><span class="tag">TypeScript</span><span class="tag">Express</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span></div>
+        <div class="links"><a href="https://devchat.alwaysdata.net/tarefas/health" target="_blank" rel="noreferrer">API no ar</a><a href="https://github.com/cauanicordeiro/gerenciador-de-tarefas" target="_blank" rel="noreferrer">Código</a></div>
+      </article>
+      <article class="card">
+        <h3>Quiz de Programação</h3>
+        <p>Quiz avaliativo full stack com cadastro, login JWT e correção no servidor. Frontend e API publicados e testados ponta a ponta.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">JWT</span></div>
+        <div class="links"><a href="https://quiz-programming-three.vercel.app" target="_blank" rel="noreferrer">Jogar</a><a href="https://github.com/cauanicordeiro/quiz-programming" target="_blank" rel="noreferrer">Código</a></div>
+      </article>
+      <article class="card">
+        <h3>Projetos de interface</h3>
+        <p>Sete projetos de HTML, CSS e JavaScript publicados: página turística, convite de evento, clube do livro, lista de compras, sorteador de números, pet shop e exercícios de responsividade.</p>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+        <div class="links"><a href="https://cauanicordeiro.github.io/local-turistico/" target="_blank" rel="noreferrer">Ver um deles</a><a href="https://github.com/cauanicordeiro?tab=repositories" target="_blank" rel="noreferrer">Todos no GitHub</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p class="sub">Engenharia com os pés no produto.</p>
+    <div class="sobre">
+      <p>Sou desenvolvedora full stack desde 2023, trabalhando num CRM de atendimento com IA usado por 100+ empresas. Meu trabalho mora no backend: mensageria em tempo real, autorização no servidor, performance de banco validada com EXPLAIN e APIs públicas documentadas.</p>
+      <p>Tranquei Engenharia Elétrica numa federal para trabalhar, voltei pelo ENEM e hoje curso Engenharia de Software. Ensino programação para 57 mil+ pessoas — explicar bem também é engenharia.</p>
+    </div>
+    <div class="stack" style="margin-top:1.5rem">
+      <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Socket.io</span><span class="tag">RabbitMQ</span><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Docker</span><span class="tag">Jest / Vitest</span>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p class="sub">Quer conversar sobre um projeto ou uma vaga?</p>
+    <div class="acoes">
+      <a class="btn btn-primario" href="https://www.linkedin.com/in/cauanicordeiro/" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a class="btn btn-secundario" href="https://www.instagram.com/caucode_/" target="_blank" rel="noreferrer">Instagram @caucode_</a>
+      <a class="btn btn-secundario" href="https://www.tiktok.com/@cau.ani" target="_blank" rel="noreferrer">TikTok @cau.ani</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">© 2026 Cauani Cordeiro · criado por caucode_ 💛</div>
+</footer>
+
+<script>
+  const raiz = document.documentElement;
+  function aplicarTema(tema) { raiz.setAttribute('data-tema', tema); localStorage.setItem('tema-portfolio', tema); }
+  const salvo = localStorage.getItem('tema-portfolio');
+  const hora = new Date().getHours();
+  aplicarTema(salvo || (hora >= 6 && hora < 18 ? 'claro' : 'escuro'));
+  document.getElementById('tema').addEventListener('click', () => {
+    aplicarTema(raiz.getAttribute('data-tema') === 'escuro' ? 'claro' : 'escuro');
+  });
+</script>
+</body>
+</html>
